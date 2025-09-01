@@ -1,0 +1,78 @@
+.todo-footer {
+  padding: 16px 20px;
+  border-top: 1px solid #e0e0e0;
+  background-color: #f9f9f9;
+}
+
+.todo-footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.todo-count {
+  color: #777;
+  font-size: 14px;
+  font-weight: 300;
+}
+
+.todo-filters {
+  display: flex;
+  gap: 8px;
+}
+
+.filter-btn {
+  background: none;
+  border: 1px solid transparent;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #777;
+  transition: all 0.2s ease;
+  font-weight: 300;
+}
+
+.filter-btn:hover {
+  border-color: #ddd;
+  color: #bfbfbf;
+}
+
+.filter-btn.active {
+  border-color: #f3e5e5;
+}
+
+.clear-completed-btn {
+  background: none;
+  border: none;
+  color: #777;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  font-weight: 300;
+}
+
+.clear-completed-btn:hover {
+  color: #333;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+@media (max-width: 480px) {
+  .todo-footer-content {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+  }
+  
+  .todo-filters {
+    justify-content: center;
+  }
+  
+  .clear-completed-btn {
+    text-align: center;
+  }
+}
